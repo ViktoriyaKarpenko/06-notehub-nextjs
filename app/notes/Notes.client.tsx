@@ -35,6 +35,7 @@ export default function NotesClient() {
     queryFn: () => fetchNotes({ page, perPage: 12, search: debouncedSearch }),
     placeholderData: keepPreviousData,
     staleTime: 1000 * 30,
+    refetchOnMount: false,
   });
 
   const notes = data?.notes ?? [];
